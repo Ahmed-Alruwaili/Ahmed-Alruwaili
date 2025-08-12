@@ -14,11 +14,12 @@ PhD candidate at Victoria University working at the intersection of cyber securi
 
 - 🔭 **Now**: Finishing an integrated PhD that delivers secure, trustworthy federated learning for IoV and quantum-assisted model selection.
 - 🧪 **Interests**: Federated learning, trust and reputation, adversarial robustness, quantum machine learning, IDS for autonomous vehicles.
-- 🎓 **Teaching**: Quantum computing instructor and cybersecurity workshops facilitator.
+- 🎓 **Teaching**: cybersecurity, Artificial Intelligence, Quantum computing instructor.
 
 ## Publications
 - **Book**: *Cybersecurity in Robotic Autonomous Vehicles: Machine Learning Applications to Detect Cyber Attacks* (CRC Press). DOI: 10.1201/9781003610908.
 - **Journal**: *Fed-DTB: A Dynamic Trust-Based Framework for Secure and Efficient Federated Learning in IoV Networks* in *Journal of Cybersecurity and Privacy*, 2025. DOI: 10.3390/jcp5030048.
+- **Conferences**: *QFLAT: Quantum Federated Learning with Adaptive Trust for Secure and Efficient IoV Networks: An Innovative Approach*
 
 ## Selected Projects
 - **Fed-DTB**. Dynamic trust evaluation with multi-factor scoring and adaptive weighting for federated learning in vehicular networks. Focus on malicious client exclusion and reliable aggregation.
@@ -27,7 +28,6 @@ PhD candidate at Victoria University working at the intersection of cyber securi
 - **YR Market Energy**. Web application that identifies optimal days and times to schedule energy-intensive tasks based on weather-informed forecasts.
 - **LiminalVR “Mood States”**. Mobile VR experience developed in Unity and C#.
 
-> Repositories will be linked as they are published publicly.
 
 ## Teaching and Outreach
 - Quantum computing instructor covering Qiskit v2, NISQ programming, and applied quantum algorithms.
