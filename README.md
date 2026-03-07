@@ -20,6 +20,8 @@ PhD candidate at Victoria University working at the intersection of cyber securi
 - **Book**: *Cybersecurity in Robotic Autonomous Vehicles: Machine Learning Applications to Detect Cyber Attacks* (CRC Press). DOI: 10.1201/9781003610908.
 - **Journal**: *Fed-DTB: A Dynamic Trust-Based Framework for Secure and Efficient Federated Learning in IoV Networks* in *Journal of Cybersecurity and Privacy*, 2025. DOI: 10.3390/jcp5030048.
 - **Conferences**: *QFLAT: Quantum Federated Learning with Adaptive Trust for Secure and Efficient IoV Networks: An Innovative Approach*
+                  *Quantum Cryptography and Quantum-Enhanced Cybersecurity: A Systematic Review of Issues, Technologies, Algorithms, and Applications.*
+                *Robustness Analysis of Fed-DTB: Coordinated Multi-VectorAttack Evaluation and Scalability Study in IoV Networks.*
 
 ## Selected Projects
 - **Fed-DTB**. Dynamic trust evaluation with multi-factor scoring and adaptive weighting for federated learning in vehicular networks. Focus on malicious client exclusion and reliable aggregation.
